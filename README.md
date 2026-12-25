@@ -2,7 +2,7 @@
 
 Data Analyst & Computer Science Graduate | PGCP-HPCSA @ C-DAC ACTS, Pune
 
-I am a Computer Science graduate from LNCT University with prior experience as a **Data Analyst** working on CRM dashboards and Information Management Systems (IMS). Currently, I am pursuing the **PGCP-HPCSA** program at **C-DAC ACTS, Pune**, building strong foundations in Linux administration, DevOps, networking, and cloud infrastructure—with a primary goal of transitioning back into **Data Science & Analytics**.
+I am a Computer Science graduate from LNCT University with prior experience as a **Data Analyst** working on CRM dashboards and Information Management Systems (IMS). Currently, I am pursuing the **PGCP-HPCSA** program at **C-DAC ACTS, Pune**, building strong foundations in Linux administration, DevOps, networking, and cloud infrastructure.
 
 ---
 
